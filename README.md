@@ -18,6 +18,7 @@ O ponto de entrada é `index.html`. CSS, JavaScript e recursos são servidos dir
 ```text
 site-gestao-tech/
 ├── index.html
+├── solucoes/                 # páginas comerciais dos cinco sistemas
 ├── css/
 │   └── style.css
 ├── js/
@@ -59,3 +60,7 @@ O formulário prepara uma mensagem para o WhatsApp. O site não possui backend n
 ## Observações de publicação
 
 O `vercel.json` mantém a publicação estática. O diretório `src/` contém código legado da migração para Next.js e não é utilizado pelo site publicado.
+
+## Apresentações comerciais
+
+Cada produto possui sua própria página HTML em `solucoes/`, com recursos, público-alvo, benefícios, acesso ao sistema e contato comercial. Os endereços de retorno ao formulário usam `?interesse=...#contato` para selecionar automaticamente a opção válida no campo de solução. A página inicial e o rodapé direcionam diretamente às apresentações.
