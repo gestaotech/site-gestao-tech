@@ -1,396 +1,159 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-  <head>
-    <!-- Metadados básicos e SEO -->
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Gestão Tech | Tecnologia para gestão e resultados</title>
-    <meta
-      name="description"
-      content="A Gestão Tech desenvolve soluções tecnológicas que simplificam processos, organizam operações e ajudam empresas a alcançar melhores resultados."
-    />
-    <meta name="theme-color" content="#115C6B" />
-    <meta property="og:title" content="Gestão Tech | Tecnologia para gestão e resultados" />
-    <meta
-      property="og:description"
-      content="Soluções tecnológicas para simplificar processos, organizar operações e apoiar a gestão do seu negócio."
-    />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
-    <meta property="og:site_name" content="Gestão Tech" />
-    <link rel="icon" type="image/png" href="./images/brand/favicon.png" />
-
-    <!-- Tipografia (Google Fonts) com fallbacks definidos no CSS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./css/style.css" />
-  </head>
-  <body>
-    <!-- Acessibilidade: permite pular navegação repetida -->
-    <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
-
-    <!-- Cabeçalho fixo: marca, navegação por âncoras e CTA -->
-    <header class="site-header" id="inicio">
-      <div class="container header-inner">
-        <a class="brand" href="#inicio" aria-label="Gestão Tech — início">
-          <img
-            src="./images/brand/logo-gestao-tech.svg"
-            alt="Gestão Tech"
-            width="680"
-            height="140"
-            decoding="async"
-          />
-        </a>
-
-        <!-- Botão do menu móvel (controlado por js/script.js) -->
-        <button
-          class="nav-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-nav"
-          aria-label="Abrir menu"
-        >
-          <span class="nav-toggle__bar" aria-hidden="true"></span>
-          <span class="nav-toggle__bar" aria-hidden="true"></span>
-          <span class="nav-toggle__bar" aria-hidden="true"></span>
-        </button>
-
-        <nav class="site-nav" id="site-nav" aria-label="Principal">
-          <ul class="site-nav__list">
-            <li><a class="site-nav__link" href="#inicio" data-section="inicio">Início</a></li>
-            <li><a class="site-nav__link" href="#sobre" data-section="sobre">Sobre nós</a></li>
-            <li><a class="site-nav__link" href="#servicos" data-section="servicos">Serviços</a></li>
-            <li><a class="site-nav__link" href="#solucoes" data-section="solucoes">Soluções</a></li>
-            <li><a class="site-nav__link" href="#contato" data-section="contato">Contato</a></li>
-          </ul>
-          <a class="btn btn--primary nav-cta nav-cta--mobile" href="#contato">Fale com a empresa</a>
-        </nav>
-
-        <a class="btn btn--primary nav-cta nav-cta--desktop" href="#contato">Fale com a empresa</a>
-      </div>
-    </header>
-
-    <main id="conteudo-principal">
-      <!-- Hero: mensagem principal, CTAs e elementos gráficos abstratos (CSS) -->
-      <section class="hero section-anchor" aria-labelledby="hero-title">
-        <div class="hero__bg" aria-hidden="true">
-          <span class="hero__shape hero__shape--grid"></span>
-          <span class="hero__shape hero__shape--ring"></span>
-          <span class="hero__shape hero__shape--line"></span>
-          <span class="hero__shape hero__shape--dot"></span>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestão Tech | Software de gestão e tecnologia para empresas</title>
+  <meta name="description" content="Sistemas de gestão empresarial, automação de processos e desenvolvimento de software sob medida. Conheça as soluções da Gestão Tech e solicite uma demonstração.">
+  <meta name="theme-color" content="#101e36">
+  <meta property="og:title" content="Gestão Tech | Tecnologia que gera resultados">
+  <meta property="og:description" content="Software para empresas que buscam organizar operações, melhorar processos e tomar decisões com mais clareza.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Gestão Tech">
+  <link rel="icon" type="image/png" href="./images/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Gestão Tech — início"><img src="./images/brand/logo-gestao-tech.svg" alt="Gestão Tech" width="680" height="140"></a>
+      <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <a href="#solucoes">Soluções</a><a href="#servicos">Serviços</a><a href="#diferenciais">Como trabalhamos</a><a href="#sobre">Sobre nós</a>
+        <a href="#contato" class="btn btn--primary nav-mobile-cta">Falar com um especialista <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </nav>
+      <a href="#contato" class="btn btn--primary nav-desktop-cta">Falar com um especialista <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </header>
+  <main id="conteudo-principal">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span></span> SOFTWARE PARA EMPRESAS</div>
+          <h1 id="hero-title">Tecnologia para uma <em>gestão mais inteligente.</em></h1>
+          <p>Sistemas de gestão e software sob medida para conectar processos, organizar operações e apoiar decisões no seu negócio.</p>
+          <div class="hero-actions"><a class="btn btn--light" href="#contato">Solicitar demonstração <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="btn btn--outline-light" href="#solucoes">Explorar soluções</a></div>
+          <div class="hero-features"><span><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Foco empresarial</span><span><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Projetos sob medida</span><span><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Atendimento consultivo</span></div>
         </div>
-        <div class="container hero__inner">
-          <div class="hero__content reveal">
-            <p class="eyebrow eyebrow--on-dark">Gestão Tech</p>
-            <h1 class="hero__title" id="hero-title">Tecnologia que transforma a gestão da sua empresa.</h1>
-            <p class="hero__lead">
-              Desenvolvemos soluções tecnológicas que simplificam processos, organizam operações e ajudam
-              empresas a alcançar melhores resultados.
-            </p>
-            <div class="hero__actions">
-              <a class="btn btn--accent" href="#solucoes">Conheça nossas soluções</a>
-              <a class="btn btn--ghost" href="#contato">Fale com um especialista</a>
-            </div>
-          </div>
-          <!-- Painel decorativo abstrato (não é fotografia) -->
-          <div class="hero__visual reveal" aria-hidden="true">
-            <div class="hero-panel">
-              <div class="hero-panel__bar"></div>
-              <div class="hero-panel__row"><span></span><span></span><span></span></div>
-              <div class="hero-panel__row hero-panel__row--wide"><span></span><span></span></div>
-              <div class="hero-panel__metric">
-                <span class="hero-panel__dot"></span>
-                <span class="hero-panel__metric-line"></span>
-              </div>
-              <div class="hero-panel__metric">
-                <span class="hero-panel__dot hero-panel__dot--teal"></span>
-                <span class="hero-panel__metric-line hero-panel__metric-line--short"></span>
+        <div class="hero-visual">
+          <div class="visual-orbit"></div>
+          <div class="visual-panel" aria-label="Ilustração conceitual de um painel de gestão empresarial">
+            <div class="visual-top"><div class="visual-lights"><i></i><i></i><i></i></div><span>Gestão empresarial</span><span class="visual-status"><i></i> Visão integrada</span></div>
+            <div class="visual-body">
+              <aside class="visual-sidebar" aria-hidden="true"><div class="visual-monogram">GT</div><span class="selected"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 16v-4m5 4V7m5 9v-6"/></svg></span><span><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14M6.5 10v7a1 1 0 0 0 1 1H14"/></svg></span><span><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2m18 0v-2a4 4 0 0 0-3-3.9M16 3a4 4 0 0 1 0 8"/><circle cx="9.5" cy="7" r="4"/></svg></span><span><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-14 4h3m4 0h3m-10 4h3"/></svg></span></aside>
+              <div class="visual-content">
+                <div class="visual-heading"><div><small>PAINEL DE GESTÃO</small><p>Visão da operação</p></div><span class="visual-filter">Visão geral</span></div>
+                <div class="visual-metrics"><div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14M6.5 10v7a1 1 0 0 0 1 1H14"/></svg><strong>Processos</strong><small>Organização</small></div><div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2m18 0v-2a4 4 0 0 0-3-3.9M16 3a4 4 0 0 1 0 8"/><circle cx="9.5" cy="7" r="4"/></svg><strong>Equipes</strong><small>Acompanhamento</small></div><div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 16v-4m5 4V7m5 9v-6"/></svg><strong>Indicadores</strong><small>Visibilidade</small></div></div>
+                <div class="visual-chart"><div><strong>Indicadores operacionais</strong><small>Acompanhamento de desempenho</small></div><div class="chart-bars" aria-hidden="true"><span style="--bar-height:44%;--bar-i:0"></span><span style="--bar-height:67%;--bar-i:1"></span><span style="--bar-height:50%;--bar-i:2"></span><span style="--bar-height:81%;--bar-i:3"></span><span style="--bar-height:64%;--bar-i:4"></span><span style="--bar-height:91%;--bar-i:5"></span><span style="--bar-height:76%;--bar-i:6"></span><span style="--bar-height:95%;--bar-i:7"></span><span style="--bar-height:82%;--bar-i:8"></span></div><div class="chart-bottom" aria-hidden="true"><span>Planejar</span><span>Executar</span><span>Acompanhar</span></div></div>
+                <div class="visual-bottom"><span><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Informações centralizadas</span><span><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Ações organizadas</span></div>
               </div>
             </div>
           </div>
+          <p class="visual-caption">Representação ilustrativa de uma operação digitalizada.</p>
         </div>
-      </section>
-
-      <!-- Sobre a Gestão Tech -->
-      <section class="section section-anchor" id="sobre" aria-labelledby="sobre-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <p class="eyebrow">Sobre nós</p>
-            <h2 class="section-title" id="sobre-title">Tecnologia com propósito. Gestão com resultados.</h2>
-          </header>
-          <div class="about-grid">
-            <div class="about-text reveal">
-              <p>
-                A Gestão Tech desenvolve soluções tecnológicas para melhorar a gestão e os processos
-                empresariais, com foco nas necessidades reais de cada organização.
-              </p>
-              <p>
-                Atuamos com compromisso com os clientes, comunicação transparente e desenvolvimento
-                orientado à eficiência operacional. Nosso trabalho busca soluções práticas, sustentáveis
-                e alinhadas à rotina do negócio.
-              </p>
-            </div>
-            <ul class="about-pillars reveal" aria-label="Compromissos da Gestão Tech">
-              <li class="pillar">
-                <span class="pillar__icon" aria-hidden="true"></span>
-                <span>Compromisso com as necessidades dos clientes</span>
-              </li>
-              <li class="pillar">
-                <span class="pillar__icon" aria-hidden="true"></span>
-                <span>Tecnologia aplicada à eficiência e à organização</span>
-              </li>
-              <li class="pillar">
-                <span class="pillar__icon" aria-hidden="true"></span>
-                <span>Soluções práticas, sustentáveis e transparentes</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- Serviços: 5 categorias com ícones SVG -->
-      <section class="section section--alt section-anchor" id="servicos" aria-labelledby="servicos-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <p class="eyebrow">Serviços</p>
-            <h2 class="section-title" id="servicos-title">Tecnologia aplicada às necessidades do seu negócio.</h2>
-          </header>
-          <div class="cards cards--services">
-            <article class="card reveal">
-              <div class="card__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M10 9l-2 2 2 2M14 9l2 2-2 2"/></svg>
-              </div>
-              <h3 class="card__title">Desenvolvimento de sistemas</h3>
-              <p class="card__text">Criação de sistemas web sob medida para apoiar processos, rotinas e objetivos do seu negócio.</p>
-              <p class="card__benefit">Benefício: ferramentas alinhadas à forma como sua empresa opera.</p>
-            </article>
-            <article class="card reveal">
-              <div class="card__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M6 16V8m6 8V4m6 12v-6"/></svg>
-              </div>
-              <h3 class="card__title">Sistemas de gestão empresarial</h3>
-              <p class="card__text">Soluções para centralizar informações, organizar atividades e apoiar o controle da operação.</p>
-              <p class="card__benefit">Benefício: mais visibilidade e organização para a gestão.</p>
-            </article>
-            <article class="card reveal">
-              <div class="card__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h6m-6 5h4m-4 5h6M14 7h6M16 12h4M14 17h6"/><circle cx="12" cy="12" r="2"/></svg>
-              </div>
-              <h3 class="card__title">Automação de processos</h3>
-              <p class="card__text">Automação de tarefas e fluxos para reduzir retrabalho e tornar rotinas mais eficientes.</p>
-              <p class="card__benefit">Benefício: ganho de tempo e consistência nos processos.</p>
-            </article>
-            <article class="card reveal">
-              <div class="card__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4m0 10v4M3 12h4m10 0h4"/><rect x="7" y="7" width="10" height="10" rx="2"/></svg>
-              </div>
-              <h3 class="card__title">Soluções personalizadas</h3>
-              <p class="card__text">Projetos desenvolvidos conforme o contexto, os desafios e as prioridades de cada empresa.</p>
-              <p class="card__benefit">Benefício: tecnologia adaptada ao seu cenário, sem excessos.</p>
-            </article>
-            <article class="card reveal">
-              <div class="card__icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/><path d="M9.5 11.5 11 13l3.5-3.5"/></svg>
-              </div>
-              <h3 class="card__title">Consultoria e suporte tecnológico</h3>
-              <p class="card__text">Orientação para decisões de tecnologia e apoio na evolução das soluções adotadas.</p>
-              <p class="card__benefit">Benefício: acompanhamento profissional com foco em continuidade.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Soluções: somente produtos existentes/identificados (sem preço inventado) -->
-      <section class="section section-anchor" id="solucoes" aria-labelledby="solucoes-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <p class="eyebrow">Soluções</p>
-            <h2 class="section-title" id="solucoes-title">Sistemas desenvolvidos para simplificar a gestão.</h2>
-          </header>
-          <div class="cards cards--solutions">
-            <article class="card card--product reveal">
-              <div class="card__product-head">
-                <span class="card__category">Sistema para restaurantes</span>
-                <h3 class="card__title">GT Restaurante</h3>
-              </div>
-              <p class="card__text">
-                Solução para organizar a operação do restaurante, centralizando rotinas e informações importantes para a gestão.
-              </p>
-              <ul class="check-list" aria-label="Funcionalidades principais do GT Restaurante">
-                <li>Gestão de mesas e pedidos</li>
-                <li>Cardápio digital</li>
-                <li>Controle de estoque</li>
-                <li>Vendas e relatórios</li>
-              </ul>
-              <p class="card__benefit">Benefício: mais controle operacional e informações para apoiar decisões.</p>
-              <div class="card__actions">
-                <a class="btn btn--primary" href="https://gest-o-de-restaurantes.vercel.app/" target="_blank" rel="noopener noreferrer">Conhecer o sistema</a>
-                <span class="card__note">Consulte valores</span>
-              </div>
-            </article>
-
-            <article class="card card--product reveal">
-              <div class="card__product-head">
-                <span class="card__category">Sistema de agendamentos</span>
-                <h3 class="card__title">Agenda Pro</h3>
-              </div>
-              <p class="card__text">
-                Sistema para organizar agendas, horários e atendimentos, facilitando o relacionamento com clientes e a rotina da equipe.
-              </p>
-              <ul class="check-list" aria-label="Recursos do Agenda Pro">
-                <li>Organização de agendamentos</li>
-                <li>Controle de horários e atendimentos</li>
-                <li>Gestão de clientes</li>
-                <li>Mais organização para a operação</li>
-              </ul>
-              <p class="card__benefit">Benefício: uma rotina de atendimento mais organizada e previsível.</p>
-              <div class="card__actions">
-                <a class="btn btn--primary" href="#contato">Solicitar apresentação</a>
-                <span class="card__note">Consulte valores</span>
-              </div>
-            </article>
-
-            <article class="card card--product reveal">
-              <div class="card__product-head">
-                <span class="card__category">Gestão de equipes e tarefas</span>
-                <h3 class="card__title">Teamflow</h3>
-              </div>
-              <p class="card__text">
-                Plataforma para acompanhar equipes, atividades e processos de trabalho, promovendo mais clareza sobre a execução das operações.
-              </p>
-              <ul class="check-list" aria-label="Recursos do Teamflow">
-                <li>Gestão de equipes</li>
-                <li>Distribuição e acompanhamento de atividades</li>
-                <li>Organização de processos</li>
-                <li>Visibilidade sobre o andamento do trabalho</li>
-              </ul>
-              <p class="card__benefit">Benefício: mais alinhamento, acompanhamento e controle das atividades.</p>
-              <div class="card__actions">
-                <a class="btn btn--primary" href="#contato">Solicitar apresentação</a>
-                <span class="card__note">Consulte valores</span>
-              </div>
-            </article>
-          </div>
-          
-        </div>
-      </section>
-
-      <!-- Diferenciais (sem números ou dados comerciais fictícios) -->
-      <section class="section section--alt section-anchor" id="diferenciais" aria-labelledby="diferenciais-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <p class="eyebrow">Diferenciais</p>
-            <h2 class="section-title" id="diferenciais-title">Mais controle. Mais eficiência. Mais resultados.</h2>
-          </header>
-          <div class="differentials reveal">
-            <div class="differential"><span class="differential__mark" aria-hidden="true">01</span><p>Soluções orientadas às necessidades empresariais.</p></div>
-            <div class="differential"><span class="differential__mark" aria-hidden="true">02</span><p>Tecnologia aplicada à rotina operacional.</p></div>
-            <div class="differential"><span class="differential__mark" aria-hidden="true">03</span><p>Organização e controle de processos.</p></div>
-            <div class="differential"><span class="differential__mark" aria-hidden="true">04</span><p>Facilidade de utilização nas soluções desenvolvidas.</p></div>
-            <div class="differential"><span class="differential__mark" aria-hidden="true">05</span><p>Evolução contínua das soluções.</p></div>
-            <div class="differential"><span class="differential__mark" aria-hidden="true">06</span><p>Compromisso com a experiência do cliente.</p></div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contato: formulário com validação e integração WhatsApp (sem armazenamento local no site) -->
-      <section class="section section-anchor" id="contato" aria-labelledby="contato-title">
-        <div class="container">
-          <header class="section-head reveal">
-            <p class="eyebrow">Contato</p>
-            <h2 class="section-title" id="contato-title">Vamos conversar sobre o seu negócio?</h2>
-            <p class="section-lead">
-              Conte-nos sobre os desafios da sua empresa. Nossa equipe poderá ajudar a identificar
-              soluções tecnológicas adequadas às suas necessidades.
-            </p>
-          </header>
-
-          <div class="contact-layout">
-            <form class="form card reveal" id="contact-form" novalidate>
-              <div class="form-row">
-                <div class="field">
-                  <label class="field__label" for="nome">Nome</label>
-                  <input class="field__input" id="nome" name="nome" type="text" autocomplete="name" required minlength="2" />
-                  <p class="field__error" id="erro-nome" aria-live="polite"></p>
-                </div>
-                <div class="field">
-                  <label class="field__label" for="telefone">Telefone</label>
-                  <input class="field__input" id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(61) 99999-9999" required />
-                  <p class="field__error" id="erro-telefone" aria-live="polite"></p>
-                </div>
-              </div>
-              <div class="field">
-                <label class="field__label" for="servico">Serviço de interesse</label>
-                <select class="field__input" id="servico" name="servico">
-                  <option value="">Selecione uma opção</option>
-                  <option value="Desenvolvimento de sistemas">Desenvolvimento de sistemas</option>
-                  <option value="Sistemas de gestão empresarial">Sistemas de gestão empresarial</option>
-                  <option value="Automação de processos">Automação de processos</option>
-                  <option value="Soluções personalizadas">Soluções personalizadas</option>
-                  <option value="Consultoria e suporte tecnológico">Consultoria e suporte tecnológico</option>
-                  <option value="GT Restaurante">GT Restaurante</option>
-                  <option value="Agenda Pro">Agenda Pro</option>
-                  <option value="Teamflow">Teamflow</option>
-                  <option value="Outro">Outro assunto</option>
-                </select>
-              </div>
-              <div class="field">
-                <label class="field__label" for="mensagem">Mensagem</label>
-                <textarea class="field__input field__input--area" id="mensagem" name="mensagem" rows="5" required minlength="10"></textarea>
-                <p class="field__error" id="erro-mensagem" aria-live="polite"></p>
-              </div>
-              <button class="btn btn--primary form__submit" type="submit">Enviar mensagem</button>
-              <p class="form__note">
-                Ao enviar, as informações preenchidas serão usadas para montar uma mensagem no WhatsApp.
-                Este site não armazena os dados em banco de dados.
-              </p>
-              <p class="form__fallback" id="whatsapp-fallback" hidden>
-                Não foi possível abrir o WhatsApp automaticamente.
-                <a id="whatsapp-fallback-link" href="https://wa.me/5561998361296" target="_blank" rel="noopener noreferrer">Abrir conversa no WhatsApp</a>.
-              </p>
-            </form>
-
-            <aside class="contact-aside reveal" aria-label="Canais de contato">
-              <div class="card contact-card">
-                <h3 class="card__title">Canais de atendimento</h3>
-                <p class="card__text">Telefone e WhatsApp: <strong>(61) 99836-1296</strong></p>
-                <p class="card__text">Horário: segunda a sexta, 09:00 às 18:00</p>
-                <a class="btn btn--secondary contact-card__btn" href="https://wa.me/5561998361296" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
-              </div>
-            </aside>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Rodapé institucional -->
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div class="footer-brand">
-          <img src="./images/brand/logo-gestao-tech.svg" alt="Gestão Tech" width="680" height="140" loading="lazy" decoding="async" />
-          <p>Tecnologia que gera resultados.</p>
-        </div>
-        <nav aria-label="Rodapé">
-          <ul class="footer-links">
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#sobre">Sobre nós</a></li>
-            <li><a href="#servicos">Serviços</a></li>
-            <li><a href="#solucoes">Soluções</a></li>
-            <li><a href="#contato">Contato</a></li>
-            <li><a href="https://wa.me/5561998361296" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
-          </ul>
-        </nav>
       </div>
-      <div class="container footer-bottom">
-        <p>© <span id="ano-atual"></span> Gestão Tech. Todos os direitos reservados.</p>
+    </section>
+    <div class="value-strip"><div class="container value-grid">
+      <div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><span><strong>Mais controle</strong><small>Informações organizadas</small></span></div>
+      <div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14M6.5 10v7a1 1 0 0 0 1 1H14"/></svg><span><strong>Menos retrabalho</strong><small>Processos mais eficientes</small></span></div>
+      <div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 16v-4m5 4V7m5 9v-6"/></svg><span><strong>Melhores decisões</strong><small>Visibilidade da operação</small></span></div>
+      <div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13v-1a9 9 0 0 1 18 0v1M3 13h4v6H5a2 2 0 0 1-2-2v-4Zm18 0h-4v6h2a2 2 0 0 0 2-2v-4Zm-4 6v1a2 2 0 0 1-2 2h-3"/></svg><span><strong>Suporte próximo</strong><small>Contato direto com a equipe</small></span></div>
+    </div></div>
+    <section class="section" id="solucoes" aria-labelledby="solucoes-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">NOSSO PORTFÓLIO</p><h2 id="solucoes-title">Soluções para diferentes<br class="desktop-break"> realidades de negócio.</h2></div><p>Conheça os sistemas da Gestão Tech e converse com nossa equipe para identificar a solução adequada ao seu segmento.</p></div>
+        <div class="product-grid"><article class="product-card">
+          <div class="product-top"><span class="product-icon"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M17 3c-3 3-4 6-4 10h5V3Zm1 10v8"/></svg></span><span class="product-category">Alimentação e operações</span></div>
+          <h3>GT Restaurante</h3><p>Organize a rotina do restaurante, do atendimento ao acompanhamento das vendas.</p>
+          <ul><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Mesas, pedidos e cardápio digital</li><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Estoque, vendas e relatórios</li></ul>
+          <div class="product-actions"><a class="text-link" href="#contato" data-interest="GT Restaurante">Solicitar demonstração <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="secondary-link" href="https://gest-o-de-restaurantes.vercel.app/" target="_blank" rel="noopener noreferrer">Acessar sistema ↗</a></div>
+        </article><article class="product-card">
+          <div class="product-top"><span class="product-icon"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-14 4h3m4 0h3m-10 4h3"/></svg></span><span class="product-category">Serviços e atendimentos</span></div>
+          <h3>Agenda Pro</h3><p>Centralize agendas e atendimentos para uma operação mais previsível.</p>
+          <ul><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Agendamentos e horários</li><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Gestão de clientes e atendimentos</li></ul>
+          <div class="product-actions"><a class="text-link" href="#contato" data-interest="Agenda Pro">Solicitar demonstração <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+        </article><article class="product-card">
+          <div class="product-top"><span class="product-icon"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2m18 0v-2a4 4 0 0 0-3-3.9M16 3a4 4 0 0 1 0 8"/><circle cx="9.5" cy="7" r="4"/></svg></span><span class="product-category">Equipes e processos</span></div>
+          <h3>Teamflow</h3><p>Acompanhe atividades e responsabilidades com mais clareza em toda a equipe.</p>
+          <ul><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Distribuição de atividades</li><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Acompanhamento de processos e equipes</li></ul>
+          <div class="product-actions"><a class="text-link" href="#contato" data-interest="Teamflow">Solicitar demonstração <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+        </article><article class="product-card">
+          <div class="product-top"><span class="product-icon"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h12v12H3zM15 9h4l3 4v4h-7M3 17H2"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><span class="product-category">Transportes e logística</span></div>
+          <h3>GT Frotas</h3><p>Apoie a gestão dos veículos e dos custos da operação de transporte.</p>
+          <ul><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Veículos, manutenção e trocas de óleo</li><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Estoque de peças e relatórios de gastos</li></ul>
+          <div class="product-actions"><a class="text-link" href="#contato" data-interest="GT Frotas">Consultar disponibilidade <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+        </article><article class="product-card">
+          <div class="product-top"><span class="product-icon"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="product-category">Recursos humanos</span></div>
+          <h3>Sistema de Ponto</h3><p>Organize registros de jornada e informações para o acompanhamento da equipe.</p>
+          <ul><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Registros de ponto e jornadas</li><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Relatórios para gestão de pessoal</li></ul>
+          <div class="product-actions"><a class="text-link" href="#contato" data-interest="Sistema de Ponto">Consultar disponibilidade <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+        </article>
+          <article class="product-card product-custom"><div class="product-top"><span class="product-icon"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m9 9-3 3 3 3m6-6 3 3-3 3"/></svg></span><span class="product-category">Projetos personalizados</span></div><h3>Uma solução sob medida</h3><p>Seu desafio é específico? Desenvolvemos software de acordo com os processos e as necessidades da sua empresa.</p><ul><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Levantamento de requisitos</li><li><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Desenvolvimento e evolução</li></ul><div class="product-actions"><a class="text-link" href="#contato" data-interest="Desenvolvimento sob medida">Conversar sobre o projeto <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div></article>
+        </div>
       </div>
-    </footer>
-
-    <!-- JavaScript puro: navegação, animações acessíveis e formulário/WhatsApp -->
-    <script src="./js/script.js"></script>
-  </body>
+    </section>
+    <section class="section section-soft" id="servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">SERVIÇOS DE TECNOLOGIA</p><h2 id="servicos-title">Da necessidade à solução.</h2></div><p>Unimos desenvolvimento e conhecimento de gestão para criar ferramentas conectadas aos objetivos da empresa.</p></div>
+        <div class="service-grid">
+          <article class="service-card"><span class="service-icon"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m9 9-3 3 3 3m6-6 3 3-3 3"/></svg></span><h3>Desenvolvimento de software</h3><p>Sistemas web personalizados, concebidos a partir das necessidades e fluxos reais da operação.</p><a href="#contato" data-interest="Desenvolvimento sob medida" class="text-link">Solicitar orçamento <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article>
+          <article class="service-card"><span class="service-icon"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14M6.5 10v7a1 1 0 0 0 1 1H14"/></svg></span><h3>Automação e integração</h3><p>Mapeamento de rotinas e avaliação de integrações para reduzir tarefas manuais e conectar informações.</p><a href="#contato" data-interest="Automação e integração" class="text-link">Explorar possibilidades <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article>
+          <article class="service-card"><span class="service-icon"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13v-1a9 9 0 0 1 18 0v1M3 13h4v6H5a2 2 0 0 1-2-2v-4Zm18 0h-4v6h2a2 2 0 0 0 2-2v-4Zm-4 6v1a2 2 0 0 1-2 2h-3"/></svg></span><h3>Consultoria e suporte</h3><p>Orientação na escolha, adoção e evolução de soluções tecnológicas para o negócio.</p><a href="#contato" data-interest="Consultoria e suporte" class="text-link">Falar com a equipe <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></article>
+        </div>
+      </div>
+    </section>
+    <section class="section process-section" id="diferenciais" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">COMO TRABALHAMOS</p><h2 id="process-title">Uma parceria em cada etapa.</h2></div><p>Uma abordagem consultiva para alinhar a tecnologia à operação e às prioridades da sua empresa.</p></div>
+        <ol class="process-grid">
+          <li><span class="step">01</span><h3>Entender</h3><p>Conversamos sobre a rotina, as necessidades e os desafios da operação.</p></li>
+          <li><span class="step">02</span><h3>Propor</h3><p>Definimos a solução e o escopo, com uma proposta adequada ao projeto.</p></li>
+          <li><span class="step">03</span><h3>Implantar</h3><p>Planejamos a adoção da tecnologia e orientamos sua utilização.</p></li>
+          <li><span class="step">04</span><h3>Evoluir</h3><p>Acompanhamos as necessidades de melhoria e continuidade da solução.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="about-section" id="sobre" aria-labelledby="sobre-title">
+      <div class="container about-grid">
+        <div><p class="eyebrow eyebrow-light">SOBRE A GESTÃO TECH</p><h2 id="sobre-title">Tecnologia com propósito.<br> Gestão com resultados.</h2><p>Somos uma software house orientada à gestão empresarial. Nosso trabalho é transformar necessidades operacionais em soluções digitais úteis, com comunicação clara e atenção ao contexto de cada cliente.</p><a href="#contato" class="btn btn--light">Conheça nossa abordagem <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+        <div class="about-values">
+          <div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><div><h3>Foco no negócio</h3><p>Entender o processo antes de definir a tecnologia.</p></div></div>
+          <div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><div><h3>Responsabilidade e transparência</h3><p>Alinhamento de requisitos, escopo e expectativas.</p></div></div>
+          <div><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13v-1a9 9 0 0 1 18 0v1M3 13h4v6H5a2 2 0 0 1-2-2v-4Zm18 0h-4v6h2a2 2 0 0 0 2-2v-4Zm-4 6v1a2 2 0 0 1-2 2h-3"/></svg><div><h3>Relacionamento próximo</h3><p>Atendimento direto e evolução conforme a necessidade.</p></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="section contact-section" id="contato" aria-labelledby="contato-title">
+      <div class="container contact-grid">
+        <div class="contact-copy"><p class="eyebrow">VAMOS CONVERSAR</p><h2 id="contato-title">Vamos encontrar a solução certa para sua empresa?</h2><p>Conte-nos sobre sua operação. Nossa equipe poderá orientar a escolha do sistema ou elaborar uma proposta para o seu projeto.</p><div class="contact-channel"><svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 9 9 0 0 1-4-.9L3 21l1.9-5.5a8.5 8.5 0 1 1 16.1-4Z"/></svg><div><small>Atendimento comercial via WhatsApp</small><a href="https://wa.me/5561998361296" target="_blank" rel="noopener noreferrer">(61) 99836-1296</a><span>Segunda a sexta, das 09h às 18h</span></div></div><a class="text-link" href="https://wa.me/5561998361296" target="_blank" rel="noopener noreferrer">Iniciar conversa diretamente <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Solicite uma apresentação</h3><p>Preencha os dados para preparar sua conversa com a equipe comercial.</p>
+          <div class="form-row"><div class="field"><label for="nome">Seu nome <span>*</span></label><input id="nome" name="nome" autocomplete="name" required minlength="2" maxlength="100" aria-describedby="erro-nome"><p class="field-error" id="erro-nome" aria-live="polite"></p></div><div class="field"><label for="empresa">Empresa <span>*</span></label><input id="empresa" name="empresa" autocomplete="organization" required minlength="2" maxlength="120" aria-describedby="erro-empresa"><p class="field-error" id="erro-empresa" aria-live="polite"></p></div></div>
+          <div class="form-row"><div class="field"><label for="telefone">Telefone / WhatsApp <span>*</span></label><input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(61) 99999-9999" required maxlength="15" aria-describedby="erro-telefone"><p class="field-error" id="erro-telefone" aria-live="polite"></p></div><div class="field"><label for="email">E-mail profissional (opcional)</label><input id="email" name="email" type="email" autocomplete="email" maxlength="160" aria-describedby="erro-email"><p class="field-error" id="erro-email" aria-live="polite"></p></div></div>
+          <div class="field"><label for="servico">Solução ou serviço de interesse <span>*</span></label><select id="servico" name="servico" required aria-describedby="erro-servico"><option value="">Selecione uma opção</option><option>GT Restaurante</option><option>Agenda Pro</option><option>Teamflow</option><option>GT Frotas</option><option>Sistema de Ponto</option><option>Desenvolvimento sob medida</option><option>Automação e integração</option><option>Consultoria e suporte</option><option>Sistemas de gestão empresarial</option><option>Outro assunto</option></select><p class="field-error" id="erro-servico" aria-live="polite"></p></div>
+          <div class="field"><label for="mensagem">Como podemos ajudar? <span>*</span></label><textarea id="mensagem" name="mensagem" rows="4" required minlength="10" maxlength="1500" placeholder="Ex.: preciso organizar a operação, reduzir tarefas manuais ou contratar um sistema de gestão." aria-describedby="erro-mensagem"></textarea><p class="field-error" id="erro-mensagem" aria-live="polite"></p></div>
+          <button class="btn btn--primary submit-btn" type="submit">Continuar pelo WhatsApp <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button>
+          <p class="form-note">O formulário prepara uma mensagem para o WhatsApp. Nenhum dado é armazenado pelo site. Você poderá revisar a mensagem antes de enviá-la.</p>
+          <p id="whatsapp-fallback" class="form-fallback" hidden>Se o WhatsApp não abrir, <a href="https://wa.me/5561998361296" id="whatsapp-fallback-link" target="_blank" rel="noopener noreferrer">abra a conversa aqui</a>.</p>
+          <noscript><p>Para entrar em contato, <a href="https://wa.me/5561998361296">acesse diretamente nosso WhatsApp</a>.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a href="#inicio" class="brand" aria-label="Gestão Tech — início"><img src="./images/brand/logo-gestao-tech.svg" alt="Gestão Tech" width="680" height="140"></a><p>Tecnologia que gera resultados.<br>Software e soluções para empresas.</p></div>
+      <div><h2>Empresa</h2><a href="#sobre">Sobre nós</a><a href="#servicos">Serviços</a><a href="#diferenciais">Como trabalhamos</a></div>
+      <div><h2>Soluções</h2><a href="#contato" data-interest="GT Restaurante">GT Restaurante</a><a href="#contato" data-interest="Agenda Pro">Agenda Pro</a><a href="#contato" data-interest="Teamflow">Teamflow</a><a href="#contato" data-interest="GT Frotas">GT Frotas</a><a href="#contato" data-interest="Sistema de Ponto">Sistema de Ponto</a></div>
+      <div><h2>Contato comercial</h2><a href="https://wa.me/5561998361296" target="_blank" rel="noopener noreferrer">(61) 99836-1296</a><span>Seg. a sex., 09h–18h</span><a href="#contato">Solicitar apresentação <svg  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="ano-atual">2026</span> Gestão Tech. Todos os direitos reservados.</p><a href="#inicio">Voltar ao topo ↑</a></div>
+  </footer>
+</body>
 </html>
