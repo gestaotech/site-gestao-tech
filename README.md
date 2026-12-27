@@ -41,20 +41,15 @@ Depois, acesse `http://localhost:8000`.
 
 ## Identidade visual
 
-- Azul-petróleo: `#115C6B`
-- Azul profundo: `#0C4A56`
-- Verde-água: `#3BB7A7`
-- Laranja: `#E87C3B`
-- Tipografia: Manrope (títulos) e Inter (textos).
-
-O layout prioriza cores, tipografia, conteúdo, ícones e elementos gráficos abstratos, sem depender de fotografias.
+A experiência institucional B2B utiliza o logotipo existente e uma paleta coerente com o seu azul: azul-marinho `#101E36`, azul `#175CD3`, branco e tons neutros. Os títulos mantêm Manrope e o corpo de texto utiliza Inter. A ilustração do painel é conceitual, não uma captura de produto.
 
 ## Funcionalidades
 
 - Navegação responsiva e menu móvel acessível.
-- Navegação por âncoras e link para pular ao conteúdo.
-- Animações discretas com respeito a `prefers-reduced-motion`.
-- Formulário com validação no navegador e preparação de mensagem para WhatsApp.
+- Navegação por âncoras, foco visível e link para pular ao conteúdo.
+- Portfólio de soluções com chamadas comerciais que selecionam automaticamente o interesse no formulário.
+- Formulário comercial B2B (nome, empresa, telefone, e-mail opcional, interesse e necessidade) com validação no navegador e preparação de mensagem para WhatsApp.
+- Suporte à impressão e preferência por movimento reduzido.
 - Ano automático no rodapé.
 
 ## Contato
@@ -63,4 +58,4 @@ O formulário prepara uma mensagem para o WhatsApp. O site não possui backend n
 
 ## Observações de publicação
 
-Esta alteração prepara o repositório para publicação estática na Vercel. A confirmação final depende do novo deploy e da inspeção dos respectivos logs e da URL publicada.
+O `vercel.json` mantém a publicação estática. O diretório `src/` contém código legado da migração para Next.js e não é utilizado pelo site publicado.
