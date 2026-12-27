@@ -19,63 +19,38 @@
 
 @media(max-width:900px){html:not(.js) .nav-toggle{display:none}html:not(.js) .header-inner{height:auto;min-height:70px;flex-wrap:wrap;padding-top:8px}html:not(.js) .site-nav{position:static;box-shadow:none;padding:0 0 14px;border:0;width:100%}}
 
-/* Motion for the hero dashboard: subtle floating, one-time chart reveal.
-   Animation starts only if its keyboard-accessible pause control is available. */
-.visual-motion-control {
-  display: inline-flex;
-  align-items: center;
-  margin-left: 9px;
-  padding: 4px 6px;
-  border: 1px solid #9cc5ff55;
-  border-radius: 5px;
-  background: transparent;
-  color: #d5e6ff;
-  font-size: 10px;
-  line-height: 1.5;
-  font-weight: 600;
-  white-space: nowrap;
-}
-.visual-motion-control:hover { background: #ffffff17; }
-.visual-motion-control:focus-visible { outline-color: #b9d5ff; }
+/* Animação automática e contínua do painel ilustrativo.
+   O conteúdo permanece estático quando o dispositivo solicita movimento reduzido. */
 @media screen and (prefers-reduced-motion: no-preference) {
-  .visual-motion-enabled .visual-panel {
+  .visual-panel {
     --panel-tilt: perspective(1100px) rotateY(-5deg) rotateX(2deg);
     --panel-lift: -9px;
     animation: gt-panel-float 5.8s ease-in-out infinite;
   }
-  .visual-motion-enabled .chart-bars span {
+  .chart-bars span {
     transform-origin: center bottom;
-    animation: gt-chart-reveal 1s cubic-bezier(.22,.61,.36,1) both;
-    animation-delay: calc(var(--bar-i, 0) * 90ms + 160ms);
+    animation: gt-chart-cycle 4.6s ease-in-out infinite both;
+    animation-delay: calc(var(--bar-i, 0) * 110ms);
   }
-  .visual-motion-enabled .visual-status i {
+  .visual-status i {
     animation: gt-status-pulse 2.8s ease-out infinite;
-  }
-  .visual-motion-enabled.is-motion-paused .visual-panel,
-  .visual-motion-enabled.is-motion-paused .chart-bars span,
-  .visual-motion-enabled.is-motion-paused .visual-status i {
-    animation-play-state: paused;
   }
   @keyframes gt-panel-float {
     0%, 100% { transform: translateY(0) var(--panel-tilt); }
     50% { transform: translateY(var(--panel-lift)) var(--panel-tilt); }
   }
-  @keyframes gt-chart-reveal {
-    from { transform: scaleY(.15); opacity: .35; }
-    to { transform: scaleY(1); opacity: 1; }
+  @keyframes gt-chart-cycle {
+    0%, 100% { transform: scaleY(.67); opacity: .82; }
+    40%, 62% { transform: scaleY(1); opacity: 1; }
   }
   @keyframes gt-status-pulse {
     0% { box-shadow: 0 0 0 0 #168b7355; }
     70%, 100% { box-shadow: 0 0 0 6px #168b7300; }
   }
-}
-@media (max-width: 650px) {
-  .visual-motion-enabled .visual-panel {
-    --panel-tilt: perspective(1100px) rotateY(0deg) rotateX(0deg);
-    --panel-lift: -5px;
+  @media (max-width: 650px) {
+    .visual-panel {
+      --panel-tilt: perspective(1100px) rotateY(0deg) rotateX(0deg);
+      --panel-lift: -5px;
+    }
   }
-  .visual-motion-control { margin-left: 3px; }
-}
-@media (prefers-reduced-motion: reduce), print {
-  .visual-motion-control { display: none !important; }
 }

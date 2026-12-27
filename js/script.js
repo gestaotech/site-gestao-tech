@@ -10,25 +10,6 @@
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
 
-  // Oferece controle explícito da animação decorativa e respeita movimento reduzido.
-  const visual = document.querySelector(".hero-visual");
-  const motionControl = document.querySelector(".visual-motion-control");
-  if (visual && motionControl && typeof window.matchMedia === "function") {
-    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let pausedByUser = false;
-    function syncMotion() {
-      visual.classList.toggle("visual-motion-enabled", !motionPreference.matches);
-      visual.classList.toggle("is-motion-paused", pausedByUser);
-      motionControl.hidden = motionPreference.matches;
-      motionControl.textContent = pausedByUser ? "Retomar animação" : "Pausar animação";
-      motionControl.setAttribute("aria-label", pausedByUser ? "Retomar animação do painel" : "Pausar animação do painel");
-    }
-    motionControl.addEventListener("click", () => { pausedByUser = !pausedByUser; syncMotion(); });
-    if (typeof motionPreference.addEventListener === "function") motionPreference.addEventListener("change", syncMotion);
-    else if (typeof motionPreference.addListener === "function") motionPreference.addListener(syncMotion);
-    syncMotion();
-  }
-
   const toggle = document.querySelector(".nav-toggle");
   const nav = document.getElementById("site-nav");
   function setMenu(open, focus) {
