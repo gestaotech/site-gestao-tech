@@ -18,3 +18,64 @@
 @media print{.site-header{position:static}.hero,.about-section{background:#fff;color:#17263d}.hero h1 em,.hero-copy>p,.hero-kicker,.hero-features,.about-grid>div:first-child>p:not(.eyebrow),.about-values h3,.about-values p{color:#17263d}.hero-visual,.hero-actions,.nav-toggle,.site-nav,.nav-desktop-cta,.contact-form,.contact-copy>.text-link,.site-footer a[href="#inicio"]{display:none!important}.section,.about-section,.hero{padding:23px 0}.product-card,.service-card,.process-grid li{break-inside:avoid}.product-grid,.service-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.hero-inner,.contact-grid{grid-template-columns:1fr}.section-heading{display:block}.container{padding:0 10px}.about-values{border-color:#ccc}.about-values>div{border-bottom-color:#ccc}.site-footer{padding-top:15px}}
 
 @media(max-width:900px){html:not(.js) .nav-toggle{display:none}html:not(.js) .header-inner{height:auto;min-height:70px;flex-wrap:wrap;padding-top:8px}html:not(.js) .site-nav{position:static;box-shadow:none;padding:0 0 14px;border:0;width:100%}}
+
+/* Motion for the hero dashboard: subtle floating, one-time chart reveal.
+   Animation starts only if its keyboard-accessible pause control is available. */
+.visual-motion-control {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 9px;
+  padding: 4px 6px;
+  border: 1px solid #9cc5ff55;
+  border-radius: 5px;
+  background: transparent;
+  color: #d5e6ff;
+  font-size: 10px;
+  line-height: 1.5;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.visual-motion-control:hover { background: #ffffff17; }
+.visual-motion-control:focus-visible { outline-color: #b9d5ff; }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .visual-motion-enabled .visual-panel {
+    --panel-tilt: perspective(1100px) rotateY(-5deg) rotateX(2deg);
+    --panel-lift: -9px;
+    animation: gt-panel-float 5.8s ease-in-out infinite;
+  }
+  .visual-motion-enabled .chart-bars span {
+    transform-origin: center bottom;
+    animation: gt-chart-reveal 1s cubic-bezier(.22,.61,.36,1) both;
+    animation-delay: calc(var(--bar-i, 0) * 90ms + 160ms);
+  }
+  .visual-motion-enabled .visual-status i {
+    animation: gt-status-pulse 2.8s ease-out infinite;
+  }
+  .visual-motion-enabled.is-motion-paused .visual-panel,
+  .visual-motion-enabled.is-motion-paused .chart-bars span,
+  .visual-motion-enabled.is-motion-paused .visual-status i {
+    animation-play-state: paused;
+  }
+  @keyframes gt-panel-float {
+    0%, 100% { transform: translateY(0) var(--panel-tilt); }
+    50% { transform: translateY(var(--panel-lift)) var(--panel-tilt); }
+  }
+  @keyframes gt-chart-reveal {
+    from { transform: scaleY(.15); opacity: .35; }
+    to { transform: scaleY(1); opacity: 1; }
+  }
+  @keyframes gt-status-pulse {
+    0% { box-shadow: 0 0 0 0 #168b7355; }
+    70%, 100% { box-shadow: 0 0 0 6px #168b7300; }
+  }
+}
+@media (max-width: 650px) {
+  .visual-motion-enabled .visual-panel {
+    --panel-tilt: perspective(1100px) rotateY(0deg) rotateX(0deg);
+    --panel-lift: -5px;
+  }
+  .visual-motion-control { margin-left: 3px; }
+}
+@media (prefers-reduced-motion: reduce), print {
+  .visual-motion-control { display: none !important; }
+}
