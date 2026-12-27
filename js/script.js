@@ -29,6 +29,12 @@
   const form = document.getElementById("contact-form");
   if (!form) return;
   const fields = Object.fromEntries(["nome", "empresa", "telefone", "email", "servico", "mensagem"].map(id => [id, document.getElementById(id)]));
+  // A apresentação comercial direciona ao formulário com o produto pré-selecionado.
+  const requestedInterest = new URLSearchParams(window.location.search).get("interesse");
+  if (requestedInterest && fields.servico &&
+      Array.from(fields.servico.options).some(option => option.value === requestedInterest)) {
+    fields.servico.value = requestedInterest;
+  }
   const fallback = document.getElementById("whatsapp-fallback");
   const fallbackLink = document.getElementById("whatsapp-fallback-link");
   const digits = value => String(value || "").replace(/\D/g, "");
